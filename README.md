@@ -13,7 +13,8 @@ Le système suit une architecture en 3 couches (3-Tiers) :
 2. **Couche Logique** : API REST construite avec **FastAPI** gérant le moteur hybride.
 3. **Couche Présentation** : Interface utilisateur moderne (HTML/JS) intégrable à Moodle.
 
-*(Insère ici ton schéma d'architecture)*
+<img width="768" height="650" alt="Capture d&#39;écran 2026-04-27 000243" src="https://github.com/user-attachments/assets/5b25899c-9ff2-4f68-ae71-a664773cbc9e" />
+
 
 ## 🤖 3. Algorithmes et Démarche DevOps (Partie 3)
 ### Algorithmes
